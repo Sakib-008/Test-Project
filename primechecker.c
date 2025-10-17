@@ -2,16 +2,16 @@
 
 int main()
 {
-    int n = 1;
+    int n = 113;
     int cnt = 0;
 
-    if (n == 1)
+    if (n <= 1)
     {
         printf("%d is NOT prime", n);
         return 0;
     }
 
-    for (int i = 1; i <= n; i++)
+    for (int i = 1; i * i <= n; i++)
         if (n % i == 0)
             cnt++;
 
