@@ -1,0 +1,4 @@
+#Ignore all .exe file
+*.exe
+#Ignore primechecker.o
+primechecker.o
